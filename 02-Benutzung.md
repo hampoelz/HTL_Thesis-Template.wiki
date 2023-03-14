@@ -13,6 +13,6 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/HTL_LaTeX-T
   * Inhaltsverzeichnis
   * Literaturverzeichnis
   * Abbildungsverzeichnis
-  * Abkürzungsverzeichnis
+  * Tabellenverzeichnis
   * Abkürzungsverzeichnis
   * Vollständiger Änderungsverlauf
