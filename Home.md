@@ -34,4 +34,3 @@
 * [Home](home)
 * [01 Erste Schritte](01-Erste-Schritte)
 * [02 Benutzung](02-Benutzung)
-* [03 Vorlage anpassen](03-Vorlage-anpassen)
