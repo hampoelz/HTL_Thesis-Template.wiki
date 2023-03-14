@@ -1,0 +1,37 @@
+# Allgemein
+
+➡ Vorkonfiguriertes LaTeX-Dokument für Diplomarbeiten
+
+> ℹ️ Dieses Projekt stellt Konfigurationen und Skripte bereit, um die Produktivität von Power-Usern zu steigern und Neulingen den Einstieg in LaTeX zu erleichtern. Es basiert auf der Basis-Vorlage [`hampoelz/HTL_LaTeX-Template`](https://github.com/hampoelz/HTL_LaTeX-Template) mit Anpassungen für Diplomarbeiten.
+
+# Besonderheiten
+
+**Einsteiger Freundlich**
+- Ein-Klick-Installation der kompletten LaTeX-Umgebung unter Windows
+- Übersichtliche und geläufige Projektstruktur wie in anderen Projekten
+- Vorkonfigurierte Diplomarbeit-Struktur, LaTeX-Befehle und -Umgebungen
+
+**Optimiert für die Nutzung mit VS Code**
+- Vorkonfiguriertes VS Code für die Nutzung mit LaTeX
+- Unterstützt [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop), [LaTeX Utilities](https://marketplace.visualstudio.com/items?itemName=tecosaur.latex-utilities), [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) und [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) sowie noch viele weitere beliebte Erweiterungen
+- Nutzen Sie die Flexibilität von VS Code, um Ihre Dokumente auf dem Gerät Ihrer Wahl zu bearbeiten und Ihre IDE an Ihre Bedürfnisse anzupassen
+
+**Einfache Updates**
+- Halten Sie Ihre Dokumente auf dem neuesten Stand der Vorlage
+- Benachrichtigung über Updates beim Öffnen des Projekts
+
+**Git und GitHub Integration**
+- Vollständig kompatibel mit der Git-Versionsverwaltung
+- Automatische Generierung eines Versionsverlaufs im Dokument
+- Automatische Erstellung und Veröffentlichung des Dokuments auf GitHub _(wenn GitHub verwendet wird)_
+
+**Anpassbar**
+- Alles lässt sich individuell anpassen und konfigurieren
+- Die Vorlage kann angepasst und als eigene Vorlage übernommen werden _(Erweiterte Funktionen wie Updates und Git/GitHub-Integration können dabei ebenfalls übernommen werden)_
+
+# Inhaltsverzeichnis
+
+* [Home](home)
+* [01 Erste Schritte](01-Erste-Schritte)
+* [02 Benutzung](02-Benutzung)
+* [03 Vorlage anpassen](03-Vorlage-anpassen)
