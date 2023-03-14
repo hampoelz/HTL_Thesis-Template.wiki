@@ -1,4 +1,4 @@
-_Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/HTL_LaTeX-Template](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung) Repository._
+_Eine ausführliche Dokumentation finden Sie im [hampoelz/HTL_LaTeX-Template](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung) Repository._
 
 **Inhaltsverzeichnis**
 
@@ -16,3 +16,5 @@ _Eine ausführliche Dokumentation finden Sie im originalen [hampoelz/HTL_LaTeX-T
   * Tabellenverzeichnis
   * Abkürzungsverzeichnis
   * Vollständiger Änderungsverlauf
+
+> ⚠ Work in Progress ⚠ ... further information will be available soon
