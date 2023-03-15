@@ -4,7 +4,7 @@ _Eine ausführliche Dokumentation finden Sie im [hampoelz/HTL_LaTeX-Template](ht
 
 * [Grundlagen](#grundlagen)
 * [Projektordnerstruktur](#projektordnerstruktur)
-* Vorkonfigurierte Befehle
+* [Vorkonfigurierte Befehle](#vorkonfigurierte-befehle)
   * Diplomanden
   * Betreuer
   * Partner
@@ -15,6 +15,7 @@ _Eine ausführliche Dokumentation finden Sie im [hampoelz/HTL_LaTeX-Template](ht
   * Abbildungsverzeichnis
   * Tabellenverzeichnis
   * Abkürzungsverzeichnis
+  * Änderungsverlauf
   * Vollständiger Änderungsverlauf
 
 > ⚠ Work in Progress ⚠ ... further information will be available soon
@@ -45,3 +46,5 @@ LaTeX-Document/
  +-- acronyms.tex                      # Datei für Abkürzungen
  +-- references.bib                    # Datei für Bibtex-Referenzen
 ```
+
+# Vorkonfigurierte Befehle
