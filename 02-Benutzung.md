@@ -3,7 +3,7 @@ _Eine ausführliche Dokumentation finden Sie im [hampoelz/HTL_LaTeX-Template](ht
 **Inhaltsverzeichnis**
 
 * [Grundlagen](#grundlagen)
-* Projektordnerstruktur(#projektordnerstruktur)
+* [Projektordnerstruktur](#projektordnerstruktur)
 * Vorkonfigurierte Befehle
   * Diplomanden
   * Betreuer
