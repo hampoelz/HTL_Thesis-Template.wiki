@@ -106,7 +106,7 @@ Fügen Sie ein automatisch erstelltes Inhaltsverzeichnis ein.
 
 ## Literaturverzeichnis
 
-Fügen Sie ein Literaturverzeichnis mit den verwendeten Quellen ein.
+Fügen Sie ein Literaturverzeichnis ein, welches alle Ihre Quellen auflistet und entsprechend formatiert.
 
 **Verwendung:** `\printLiteratur`
 
