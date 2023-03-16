@@ -5,11 +5,11 @@ _Eine ausführliche Dokumentation finden Sie im [hampoelz/HTL_LaTeX-Template](ht
 * [Grundlagen](#grundlagen)
 * [Projektordnerstruktur](#projektordnerstruktur)
 * [Vorkonfigurierte Befehle](#vorkonfigurierte-befehle)
-  * Diplomanden
-  * Betreuer
-  * Partner
-  * Deckblatt
-  * Eidesstattliche Erklärung
+  * [Diplomanden](#diplomanden)
+  * [Betreuer](#betreuer)
+  * [Partner](#partner)
+  * [Deckblatt](#deckblatt)
+  * [Eidesstattliche Erklärung]()
   * Inhaltsverzeichnis
   * Literaturverzeichnis
   * Abbildungsverzeichnis
@@ -48,3 +48,47 @@ LaTeX-Document/
 ```
 
 # Vorkonfigurierte Befehle
+
+## Diplomanden
+
+Fügen Sie einen Diplomanden zu Ihrer Arbeit hinzu. Die angegebene Person wird automatisch auf dem Deckblatt und in der eidesstattlichen Erklärung angezeigt. Sie können diesen Befehl mehrmals verwenden, um weitere Diplomanden hinzuzufügen.
+
+Dieser Befehl ist erforderlich, wenn Sie das automatisch generierte Deckblatt oder die eidesstattliche Erklärung verwenden.
+
+**Verwendung:** `\Diplomand{<Name>}`
+
+## Betreuer
+
+Fügen Sie einen Betreuer zu Ihrer Arbeit hinzu. Die angegebene Person wird automatisch auf dem Deckblatt angezeigt. Sie können diesen Befehl mehrmals verwenden, um weitere Betreuer hinzuzufügen.
+
+Dieser Befehl ist erforderlich, wenn Sie das automatisch generierte Deckblatt verwenden.
+
+**Verwendung:** `\Betreuer{<Name>}`
+
+## Partner
+
+Fügen Sie ein Partnerunternehmen mit Betreuern aus dieser Firma zu Ihrer Arbeit hinzu. Die angegebene Firma und Personen werden automatisch auf dem Deckblatt angezeigt. Sie können diese Befehle mehrmals verwenden, um weitere Firmen und Firmen-Betreuer hinzuzufügen.
+
+Diese Befehle sind optional. Wenn Sie sie nicht verwenden, wird der Unternehmensbereich auf dem Deckblatt ausgeblendet.
+
+- **Partnerunternehmen hinzufügen:** `\PartnerFirma{<Name>}`
+- **Betreuer aus dem Partnerunternehmen hinzufügen:** `\PartnerFirmaBetreuer{<Funktion>}{<Name>}`
+
+Um eine Firma "Firma 1" mit dem Betreuer "Person 1" und der Ansprechperson "Person 2" hinzuzufügen, können Sie die Befehle wie folgt verwenden:
+
+```tex
+\PartnerFirma{Firma 1}
+\PartnerFirmaBetreuer{Betreuer}{Person 1}
+\PartnerFirmaBetreuer{Ansprechperson}{Person 2}
+```
+
+## Deckblatt
+
+Ein automatisch Erstelltes Deckblatt wird an der stelle des Befehls eingefügt. Das Deckblatt enthält den Titel Ihrer Arbeit, die angegebenen [Diplomanden](#diplomanden) sowie [Betreuer](#betreuer). Wenn Sie [Partnerunternehmen](#partner) angegeben haben, werden diese ebenfalls angezeigt, einschließlich der Betreuer und ihrer Funktion.
+
+Optional kann ein benutzerdefiniertes Logo mit dem Befehl `\DeckblattBild{<Pfad zum Bild>}` angezeigt werden. Standardmäßig wird das Logo der HTL Weiz Emily angezeigt. Wenn Sie kein Logo benötigen, entfernen Sie den Befehl.
+
+**Verwendung:** `\printDeckblatt`
+
+> Hinweis: Definieren Sie Diplomanden, Betreuer sowie optional Partnerunternehmen und Logo bevor Sie das Deckblatt einfügen.
+
