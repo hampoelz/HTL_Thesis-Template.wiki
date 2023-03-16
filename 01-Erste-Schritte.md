@@ -41,7 +41,7 @@ _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_Thesis-Template/wiki/0
 - [luatex](https://ctan.org/pkg/luatex)
 - [lacheck](https://ctan.org/pkg/lacheck)
 
-> **Es wird nicht empfohlen, MikTeX zu verwenden!** Wenn Sie MikTeX trotzdem benutzen wollen, stellen Sie sicher, dass Sie eine Perl-Distribution auf Ihrem System installiert haben
+> **Es wird nicht empfohlen, MikTeX zu verwenden!** Wenn Sie MikTeX trotzdem benutzen wollen, stellen Sie sicher, dass Sie eine [Perl](https://www.perl.org/)-Distribution _(zum Beispiel [strawberry-perl](https://strawberryperl.com/))_ auf Ihrem System installiert haben
 
 Nachdem alles installiert wurde, erstellen Sie Ihr Dokument mit dieser Vorlage:
 
