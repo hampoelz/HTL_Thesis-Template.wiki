@@ -67,7 +67,7 @@ Dieser Befehl ist erforderlich, wenn Sie das automatisch generierte Deckblatt ve
 
 Fügen Sie ein Partnerunternehmen mit Betreuern aus dieser Firma zu Ihrer Arbeit hinzu. Die angegebene Firma und Personen werden automatisch auf dem Deckblatt angezeigt. Sie können diese Befehle mehrmals verwenden, um weitere Firmen und Firmen-Betreuer hinzuzufügen.
 
-Diese Befehle sind optional. Wenn Sie sie nicht verwenden, wird der Unternehmensbereich auf dem Deckblatt ausgeblendet.
+Diese Befehle sind optional. Wenn Sie sie nicht verwenden, wird der entsprechende Bereich auf dem Deckblatt ausgeblendet.
 
 - **Partnerunternehmen hinzufügen:** `\PartnerFirma{<Name>}`
 - **Betreuer aus dem Partnerunternehmen hinzufügen:** `\PartnerFirmaBetreuer{<Funktion>}{<Name>}`
