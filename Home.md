@@ -34,3 +34,7 @@
 * [Home](home)
 * [01 Erste Schritte](01-Erste-Schritte)
 * [02 Benutzung](02-Benutzung)
+
+# Beispiele
+
+* [HTL_Thesis-Template.pdf](https://github.com/hampoelz/HTL_Thesis-Template/releases/download/build/HTL_Thesis-Template.pdf)
