@@ -146,7 +146,7 @@ Um festgelegte Abkürzungen im Text anzuzeigen, verwenden Sie den Befehl `\ac{<K
 
 Nützliche Links:
 
-- LaTeX Abkürzungsverzeichnis: https://de.wikibooks.org/wiki/LaTeX-W%C3%B6rterbuch:_Abk%C3%BCrzungsverzeichnis
+- LaTeX Abkürzungsverzeichnis: https://de.wikibooks.org/wiki/LaTeX-Wörterbuch:_Abkürzungsverzeichnis
 - Verwendung von Acronym: http://mirrors.ctan.org/macros/latex/contrib/acronym/acronym.pdf
 
 ## Änderungsverlauf
