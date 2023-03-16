@@ -36,7 +36,6 @@ _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_Thesis-Template/wiki/0
 
 - [git](https://gitforwindows.org/)
 - [vs-code](https://code.visualstudio.com/)
-- [perl](https://www.perl.org/) _(zum Beispiel [strawberry-perl](https://strawberryperl.com/))_
 - eine TeX-Distribution _(zum Beispiel [miktex](https://miktex.org/) oder [texlive](https://www.tug.org/texlive/))_
 - [latexmk](https://ctan.org/pkg/latexmk/)
 - [luatex](https://ctan.org/pkg/luatex)
@@ -66,7 +65,6 @@ _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_Thesis-Template/wiki/0
 
 - [git](https://git-scm.com/)
 - [vs-code](https://code.visualstudio.com/)
-- [perl](https://www.perl.org/)
 - [texlive-full](https://www.tug.org/texlive/)
 - [jq](https://stedolan.github.io/jq/) (nur auf Geräten mit ARM-Architektur erforderlich)
 
@@ -77,8 +75,8 @@ Wenn Sie eine Debian-basierte Distribution verwenden, können Sie mit den folgen
 > Das Paket `texlive-full` benötigt ca. 6GB an Speicherplatz. Sie können ca. 3GB einsparen, wenn Sie texlive ohne Dokumentationen, Sprachpakete und CJK-Pakete installieren. Nachfolgend finden Sie eine entsprechende Anleitung.
 
 ```bash
-# git, perl und jq installieren
-sudo apt install git perl jq
+# git und jq installieren
+sudo apt install git jq
 
 # vs-code installieren
 # Quelle: https://code.visualstudio.com/docs/setup/linux
