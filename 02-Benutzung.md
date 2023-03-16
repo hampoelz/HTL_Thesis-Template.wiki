@@ -136,7 +136,7 @@ Fügen Sie ein Tabellenverzeichnis ein, welches alle beschrifteten Tabellen aufl
 
 ## Abkürzungsverzeichnis
 
-Fügen Sie ein Abkürzungsverzeichnis der verwendeten Abkürzungen ein.
+Fügen Sie ein Abkürzungsverzeichnis ein, welches alle verwendeten Abkürzungen auflistet.
 
 **Verwendung:** `\printTabellen`
 
