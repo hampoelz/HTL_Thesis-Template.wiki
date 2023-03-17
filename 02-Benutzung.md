@@ -161,4 +161,6 @@ Weitere Informationen finden Sie in der HTL-Vorlage: [hampoelz/HTL_LaTeX-Templat
 
 Fügen Sie eine Tabelle ein, welche die Änderungen aus dem Git-Änderungsverlauf des Dokuments visualisiert. Da diese Historie sehr lang werden kann, empfiehlt es sich, den kompletten Änderungsverlauf erst am Ende des Dokuments einzufügen.
 
+**Verwendung:** `\printFullChangelog`
+
 Weitere Informationen finden Sie in der HTL-Vorlage: [hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung#git-versionsverlauf](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung#git-versionsverlauf)
