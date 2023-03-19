@@ -138,7 +138,7 @@ Fügen Sie ein Tabellenverzeichnis ein, welches alle beschrifteten Tabellen aufl
 
 Fügen Sie ein Abkürzungsverzeichnis ein, welches alle verwendeten Abkürzungen auflistet.
 
-**Verwendung:** `\printTabellen`
+**Verwendung:** `\printAkronyme`
 
 Sie können Ihre Abkürzungen zur Datei `acronyms.tex` hinzufügen. Die Datei enthält bereits ein Beispiel. Um das Beispiel auszukommentieren, entfernen Sie das `%` am Anfang der entsprechenden Zeile.
 
