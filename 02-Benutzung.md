@@ -17,6 +17,7 @@ _Eine ausführliche Dokumentation finden Sie im [hampoelz/HTL_LaTeX-Template](ht
   * [Abkürzungsverzeichnis](#abkürzungsverzeichnis)
   * [Änderungsverlauf](#änderungsverlauf)
   * [Vollständiger Änderungsverlauf](#vollständiger-änderungsverlauf)
+  * [Anhänge](#anhänge)
 
 # Grundlagen
 
@@ -164,3 +165,7 @@ Fügen Sie eine Tabelle ein, welche die Änderungen aus dem Git-Änderungsverlau
 **Verwendung:** `\printFullChangelog`
 
 Weitere Informationen finden Sie in der HTL-Vorlage: [hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung#git-versionsverlauf](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung#git-versionsverlauf)
+
+## Anhänge
+
+> ⚠ Work in Progress ⚠ ... further information will be available soon
