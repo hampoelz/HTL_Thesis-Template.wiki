@@ -150,7 +150,13 @@ Nützliche Links:
 
 ## Anhang
 
-> ⚠ Work in Progress ⚠ ... further information will be available soon
+Fügen Sie einen Abschnitt für Anhänge ein, in dem Sie zusätzliche Informationen wie Forschungsergebnisse, Datenauswertungen, Protokolle, umfangreiche Statistiken, E-Mails und Kopien von Briefen oder Formularen unterbringen können.
+
+**Verwendung:** `\printAppendix`
+
+Kennzeichnen Sie einen Abschnitt als Anhang, indem Sie diesen in die Datei `appendix.tex` schreiben. Ein Abschnitt bzw. Anhang wird wie üblich mit dem Befehl `\section{<Name des Anhangs>}` gekennzeichnet. Diese Abschnitte werden dann jedoch mit Großbuchstaben nummeriert. Für Unterabschnitte wird nach wie vor der "subsection" Befehl verwendet.
+
+Sie können auf einen Anhang genauso verweisen wie auf jedes andere Kapitel oder Objekt. Sie müssen lediglich mit `\label{<Name>}` einen Anker setzen und können dann mit `\ref{<Name>}` auf den Anhang verweisen.
 
 ## Änderungsverlauf
 
