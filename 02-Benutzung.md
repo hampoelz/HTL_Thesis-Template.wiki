@@ -1,5 +1,3 @@
-_Eine ausführliche Dokumentation finden Sie im [hampoelz/HTL_LaTeX-Template](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung) Repository._
-
 **Inhaltsverzeichnis**
 
 * [Grundlagen](#grundlagen)
