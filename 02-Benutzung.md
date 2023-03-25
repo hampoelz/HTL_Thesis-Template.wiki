@@ -15,7 +15,7 @@
   * [Abkürzungsverzeichnis](#abkürzungsverzeichnis)
   * [Änderungsverlauf](#änderungsverlauf)
   * [Vollständiger Änderungsverlauf](#vollständiger-änderungsverlauf)
-  * [Anhänge](#anhänge)
+  * [Anhang](#anhang)
 
 # Grundlagen
 
@@ -164,6 +164,6 @@ Fügen Sie eine Tabelle ein, welche die Änderungen aus dem Git-Änderungsverlau
 
 Weitere Informationen finden Sie in der HTL-Vorlage: [hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung#git-versionsverlauf](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung#git-versionsverlauf)
 
-## Anhänge
+## Anhang
 
 > ⚠ Work in Progress ⚠ ... further information will be available soon
