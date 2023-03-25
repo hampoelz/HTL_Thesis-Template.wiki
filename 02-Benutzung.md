@@ -12,8 +12,8 @@
   * [Literaturverzeichnis](#literaturverzeichnis)
   * [Abbildungsverzeichnis](#abbildungsverzeichnis)
   * [Tabellenverzeichnis](#tabellenverzeichnis)
-  * [Abkürzungsverzeichnis](#abkürzungsverzeichnis)
-  * [Anhang](#anhang)
+  * [Abkürzungsverzeichnis _(Acronyme)_](#abkürzungsverzeichnis)
+  * [Anhang _(Appendix)_](#anhang)
   * [Änderungsverlauf](#änderungsverlauf)
   * [Vollständiger Änderungsverlauf](#vollständiger-änderungsverlauf)
 
