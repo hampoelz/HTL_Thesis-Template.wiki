@@ -13,9 +13,9 @@
   * [Abbildungsverzeichnis](#abbildungsverzeichnis)
   * [Tabellenverzeichnis](#tabellenverzeichnis)
   * [Abkürzungsverzeichnis](#abkürzungsverzeichnis)
+  * [Anhang](#anhang)
   * [Änderungsverlauf](#änderungsverlauf)
   * [Vollständiger Änderungsverlauf](#vollständiger-änderungsverlauf)
-  * [Anhang](#anhang)
 
 # Grundlagen
 
@@ -148,6 +148,10 @@ Nützliche Links:
 - LaTeX Abkürzungsverzeichnis: https://de.wikibooks.org/wiki/LaTeX-Wörterbuch:_Abkürzungsverzeichnis
 - Verwendung von Acronym: http://mirrors.ctan.org/macros/latex/contrib/acronym/acronym.pdf
 
+## Anhang
+
+> ⚠ Work in Progress ⚠ ... further information will be available soon
+
 ## Änderungsverlauf
 
 Fügen Sie eine Zeitleiste ein, welche die letzten 5 Änderungen aus dem Git-Änderungsverlauf des Dokuments visualisiert. Die Vorlage fügt den Änderungsverlauf bereits standardmäßig in die Datei `02_Vorbemerkung.tex` ein.
@@ -163,7 +167,3 @@ Fügen Sie eine Tabelle ein, welche die Änderungen aus dem Git-Änderungsverlau
 **Verwendung:** `\printFullChangelog`
 
 Weitere Informationen finden Sie in der HTL-Vorlage: [hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung#git-versionsverlauf](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung#git-versionsverlauf)
-
-## Anhang
-
-> ⚠ Work in Progress ⚠ ... further information will be available soon
