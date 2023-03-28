@@ -99,7 +99,7 @@ An der Stelle des Befehls wird eine automatisch generierte eidesstattliche Erkl�
 
 > _Definieren Sie Diplomanden bevor Sie die eidesstattliche Erkl채rung einf체gen._
 
-Ein Beispiel f체r die Eidesstattliche Erkl채rung finden Sie in der Test-PDF "[HTL_Thesis-Template.pdf](https://github.com/hampoelz/HTL_Thesis-Template/releases/download/build/HTL_Thesis-Template.pdf)".
+Ein Beispiel f체r die Eidesstattliche Erkl채rung finden Sie in der Test-PDF [HTL_Thesis-Template.pdf](https://github.com/hampoelz/HTL_Thesis-Template/releases/download/build/HTL_Thesis-Template.pdf).
 
 ## Inhaltsverzeichnis
 
