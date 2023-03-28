@@ -154,9 +154,11 @@ Fügen Sie einen Abschnitt für Anhänge ein, in dem Sie zusätzliche Informatio
 
 **Verwendung:** `\printAppendix`
 
-Kennzeichnen Sie einen Abschnitt als Anhang, indem Sie diesen in die Datei `appendix.tex` schreiben. Ein Abschnitt bzw. Anhang wird wie üblich mit dem Befehl `\section{<Name des Anhangs>}` gekennzeichnet. Diese Abschnitte werden dann jedoch mit Großbuchstaben nummeriert. Für Unterabschnitte wird nach wie vor der "subsection" Befehl verwendet.
+Kennzeichnen Sie einen Abschnitt als Anhang, indem Sie diesen in die Datei `appendix.tex` schreiben. Ein Abschnitt bzw. Anhang wird wie üblich mit dem Befehl `\section{<Name des Anhangs>}` gekennzeichnet. Diese Abschnitte werden dann jedoch anstatt mit Ziffern mit Großbuchstaben nummeriert. Für Unterabschnitte wird nach wie vor der "subsection" Befehl verwendet.
 
 Auf einen Anhang können Sie genauso verweisen wie auf jedes andere Kapitel oder Objekt. Sie müssen lediglich mit `\label{<Name>}` einen Anker setzen und können dann mit `\ref{<Name>}` auf den Anhang verweisen.
+
+Die Seitenbeschriftung erfolgt entsprechend der Nummerierung der Anhänge. Das bedeutet, wenn Sie einen Anhang "A" einfügen, der 3 Seiten umfasst, werden die entsprechenden Seiten mit "A.1" bis "A.3" beschriftet. Ein Anhang "B" wird entsprechend mit "B.1" bis "B.x" beschriftet. Nach dem Abschnitt für Anhänge ist die Seitennummerierung deaktiviert. Vergewissern Sie sich daher, dass dieser Abschnitt erst unmittelbar am Ende Ihres Dokuments eingefügt wird und dass alle nachfolgenden Seiten nicht mehr nummeriert werden.
 
 ## Änderungsverlauf
 
