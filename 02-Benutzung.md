@@ -48,7 +48,7 @@ LaTeX-Document/
 
 ## Diplomanden
 
-Fügen Sie einen Diplomanden zu Ihrer Arbeit hinzu. Die angegebene Person wird automatisch auf dem Deckblatt und in der eidesstattlichen Erklärung angezeigt. Sie können diesen Befehl mehrmals verwenden, um weitere Diplomanden hinzuzufügen.
+Fügen Sie einen Diplomanden zu Ihrer Arbeit hinzu. Die angegebene Person wird automatisch auf dem [Deckblatt](#deckblatt) und in der [eidesstattlichen Erklärung](#eidesstattliche-erklärung) angezeigt. Sie können diesen Befehl mehrmals verwenden, um weitere Diplomanden hinzuzufügen.
 
 Dieser Befehl ist erforderlich, wenn Sie das automatisch generierte Deckblatt oder die eidesstattliche Erklärung verwenden.
 
@@ -56,7 +56,7 @@ Dieser Befehl ist erforderlich, wenn Sie das automatisch generierte Deckblatt od
 
 ## Betreuer
 
-Fügen Sie einen Betreuer zu Ihrer Arbeit hinzu. Die angegebene Person wird automatisch auf dem Deckblatt angezeigt. Sie können diesen Befehl mehrmals verwenden, um weitere Betreuer hinzuzufügen.
+Fügen Sie einen Betreuer zu Ihrer Arbeit hinzu. Die angegebene Person wird automatisch auf dem [Deckblatt](#deckblatt) angezeigt. Sie können diesen Befehl mehrmals verwenden, um weitere Betreuer hinzuzufügen.
 
 Dieser Befehl ist erforderlich, wenn Sie das automatisch generierte Deckblatt verwenden.
 
@@ -64,7 +64,7 @@ Dieser Befehl ist erforderlich, wenn Sie das automatisch generierte Deckblatt ve
 
 ## Partnerunternehmen
 
-Fügen Sie ein Partnerunternehmen mit Betreuern aus dieser Firma zu Ihrer Arbeit hinzu. Die angegebene Firma und Personen werden automatisch auf dem Deckblatt angezeigt. Sie können diese Befehle mehrmals verwenden, um weitere Firmen und Firmen-Betreuer hinzuzufügen.
+Fügen Sie ein Partnerunternehmen mit Betreuern aus dieser Firma zu Ihrer Arbeit hinzu. Die angegebene Firma und Personen werden automatisch auf dem [Deckblatt](#deckblatt) angezeigt. Sie können diese Befehle mehrmals verwenden, um weitere Firmen und Firmen-Betreuer hinzuzufügen.
 
 Diese Befehle sind optional. Wenn Sie sie nicht verwenden, wird der entsprechende Bereich auf dem Deckblatt ausgeblendet.
 
@@ -89,6 +89,8 @@ Optional kann ein benutzerdefiniertes Logo mit dem Befehl `\DeckblattBild{<Pfad 
 
 > _Definieren Sie Diplomanden, Betreuer sowie optional Partnerunternehmen und Logo bevor Sie das Deckblatt einfügen._
 
+Ein Beispiel für das Deckblatt finden Sie in der Test-PDF [HTL_Thesis-Template.pdf](https://github.com/hampoelz/HTL_Thesis-Template/releases/download/build/HTL_Thesis-Template.pdf).
+
 ## Eidesstattliche Erklärung
 
 An der Stelle des Befehls wird eine automatisch generierte eidesstattliche Erklärung eingefügt. Die Seite enthält eine eidesstattliche Erklärung und eine Liste der zu unterzeichnenden Diplomanden.
@@ -97,11 +99,15 @@ An der Stelle des Befehls wird eine automatisch generierte eidesstattliche Erkl�
 
 > _Definieren Sie Diplomanden bevor Sie die eidesstattliche Erklärung einfügen._
 
+Ein Beispiel für die Eidesstattliche Erklärung finden Sie in der Test-PDF "[HTL_Thesis-Template.pdf](https://github.com/hampoelz/HTL_Thesis-Template/releases/download/build/HTL_Thesis-Template.pdf)".
+
 ## Inhaltsverzeichnis
 
 Fügen Sie ein automatisch erstelltes Inhaltsverzeichnis ein.
 
 **Verwendung:** `\printInhaltsverzeichnis`
+
+Ein Beispiel für das Inhaltsverzeichnis finden Sie in der Test-PDF [HTL_Thesis-Template.pdf](https://github.com/hampoelz/HTL_Thesis-Template/releases/download/build/HTL_Thesis-Template.pdf).
 
 ## Literaturverzeichnis
 
