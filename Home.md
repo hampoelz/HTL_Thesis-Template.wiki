@@ -38,3 +38,5 @@
 # Beispiele
 
 * [HTL_Thesis-Template.pdf](https://github.com/hampoelz/HTL_Thesis-Template/releases/download/build/HTL_Thesis-Template.pdf)
+
+_Weitere Beispiele sind bald verfügbar._
