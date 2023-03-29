@@ -7,7 +7,8 @@
 # Besonderheiten
 
 **Einsteiger Freundlich**
-- Ein-Klick-Installation der kompletten LaTeX-Umgebung unter Windows _(Funktioniert auch auf Schul-PCs)_
+- Ein-Klick-Installation der kompletten LaTeX-Umgebung unter Windows
+- Kompatibel mit Computern in der Schule
 - Übersichtliche und geläufige Projektstruktur wie in anderen Projekten
 - Vorkonfigurierte Diplomarbeit-Struktur, LaTeX-Befehle und -Umgebungen
 
