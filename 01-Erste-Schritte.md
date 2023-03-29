@@ -9,7 +9,7 @@
 
 ## Automatische Einrichtung (Windows)
 
-Dieses Projekt enthält ein Skript, das beim ersten Start die gesamte erforderliche Software installiert und konfiguriert sowie Ihr Dokument basierend auf dieser Vorlage erstellt.
+Dieses Projekt enthält ein Skript, das beim ersten Start die gesamte erforderliche Software installiert und konfiguriert sowie Ihr Dokument basierend auf dieser Vorlage erstellt. Es werden **keine** Administrationsrechte benötigt - somit funktioniert die automatische Einrichtung auch auf Schul-PCs.
 
 _Je nachdem, welche Programme Sie bereits installiert haben, können bis zu ~5 GB heruntergeladen und installiert werden._
 
