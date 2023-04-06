@@ -24,6 +24,7 @@
 **Git und GitHub Integration**
 - Vollständig kompatibel mit der Git-Versionsverwaltung
 - Automatische Generierung eines Versionsverlaufs im Dokument
+- Automatische Erstellung eines Pull-Requests, wenn die Vorlage aktualisiert wurde _(wenn GitHub verwendet wird)_
 - Automatische Erstellung und Veröffentlichung des Dokuments auf GitHub _(wenn GitHub verwendet wird)_
 
 **Anpassbar**
