@@ -64,6 +64,7 @@ _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_Thesis-Template/wiki/0
 **Erforderliche Software**:
 
 - [git](https://git-scm.com/) _≥ v2.22_
+- [perl](https://www.perl.org/)
 - [vs-code](https://code.visualstudio.com/)
 - [texlive-full](https://www.tug.org/texlive/)
 - [jq](https://stedolan.github.io/jq/) (nur auf Geräten mit ARM-Architektur erforderlich)
