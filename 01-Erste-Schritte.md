@@ -69,7 +69,7 @@ _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_Thesis-Template/wiki/0
 - [texlive-full](https://www.tug.org/texlive/)
 - [jq](https://stedolan.github.io/jq/) (nur auf Geräten mit ARM-Architektur erforderlich)
 
-Es wird empfohlen, eine ArchLinux-basierte Distribution zu verwenden, da dort die neuesten Pakete verfügbar sind:
+Es wird empfohlen, eine **ArchLinux-basierte Distribution** zu verwenden, da dort die neuesten Pakete verfügbar sind:
 
 ```bash
 # git, perl, jq und texlive installieren
@@ -82,7 +82,7 @@ cd visual-studio-code-bin
 makepkg -si
 ```
 
-Wenn Sie eine Debian-basierte Distribution verwenden, können Sie mit den folgenden Befehlen alles installieren:
+Wenn Sie eine **Debian-basierte Distribution** verwenden, können Sie mit den folgenden Befehlen alles installieren:
 
 > ⚠️ Warnung
 >
