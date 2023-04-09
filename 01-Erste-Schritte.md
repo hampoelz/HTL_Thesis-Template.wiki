@@ -26,7 +26,7 @@ Um den Ordner der Dokument-Dateien direkt zu benennen, ersetzen Sie `LaTeXDocume
 
 > _Fehlerbehebung:_
 > - _Die Installation bleibt bei einem Texlive-Paket stecken: Versuchen Sie, die <kbd>Enter</kbd> Taste zu drücken._
-> - _Die Dokumentkompilierung ist nach erfolgreicher Installation nicht möglich: Versuchen Sie, VS Code neu zu starten._
+> - _Das erstellen des Dokuments ist nach erfolgreicher Installation nicht möglich: Versuchen Sie, VS Code neu zu starten._
 
 _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_Thesis-Template/wiki/02-Benutzung) erfahren Sie mehr über die Verwendung dieser Vorlage._
 
@@ -34,9 +34,9 @@ _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_Thesis-Template/wiki/0
 
 **Erforderliche Software**:
 
-- [git](https://gitforwindows.org/)
+- [git](https://gitforwindows.org/) _≥ v2.22_
 - [vs-code](https://code.visualstudio.com/)
-- eine TeX-Distribution _(zum Beispiel [miktex](https://miktex.org/) oder [texlive](https://www.tug.org/texlive/))_
+- eine TeX-Distribution _(zum Beispiel [texlive](https://www.tug.org/texlive/) oder [miktex](https://miktex.org/))_
 - [latexmk](https://ctan.org/pkg/latexmk/)
 - [luatex](https://ctan.org/pkg/luatex)
 - [lacheck](https://ctan.org/pkg/lacheck)
@@ -63,10 +63,23 @@ _Im Abschnitt [Benutzung](https://github.com/hampoelz/HTL_Thesis-Template/wiki/0
 
 **Erforderliche Software**:
 
-- [git](https://git-scm.com/)
+- [git](https://git-scm.com/) _≥ v2.22_
 - [vs-code](https://code.visualstudio.com/)
 - [texlive-full](https://www.tug.org/texlive/)
 - [jq](https://stedolan.github.io/jq/) (nur auf Geräten mit ARM-Architektur erforderlich)
+
+Es wird empfohlen, eine ArchLinux-basierte Distribution zu verwenden, da dort die neuesten Pakete verfügbar sind:
+
+```bash
+# git, perl, jq und texlive installieren
+sudo pacman -S git perl jq texlive-most texlive-latexextra texlive-bibtexextra biber
+
+# vs-code installieren
+sudo pacman -S --needed git base-devel
+git clone https://aur.archlinux.org/visual-studio-code-bin.git
+cd visual-studio-code-bin
+makepkg -si
+```
 
 Wenn Sie eine Debian-basierte Distribution verwenden, können Sie mit den folgenden Befehlen alles installieren:
 
