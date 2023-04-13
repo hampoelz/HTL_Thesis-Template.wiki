@@ -15,7 +15,7 @@ _Je nachdem, welche Programme Sie bereits installiert haben, können bis zu ~5 G
 
 Das Skript kann mehrere Male ausgeführt werden, um weitere Dokumente einzurichten.
 
-1. Navigieren Sie zu dem Ordner, in dem Sie ein neues Dokument erstellen möchten
+1. Navigieren Sie zu dem Ordner, in dem Sie ein neues Dokument erstellen möchten _(Hinweis: Das Skript wird dort einen neuen Unterordner für die Dokumentdateien erstellen)_
 2. Kopieren Sie den folgenden Befehl, fügen Sie ihn in die Adressleiste des Datei-Explorers oder in eine Eingabeaufforderung ein und drücken Sie die <kbd>Enter</kbd> Taste:
 
 ```ps
