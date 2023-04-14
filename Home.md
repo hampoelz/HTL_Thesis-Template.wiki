@@ -4,6 +4,14 @@
 
 > ℹ️ Dieses Projekt stellt Konfigurationen und Skripte bereit, um die Produktivität von Power-Usern zu steigern und Neulingen den Einstieg in LaTeX zu erleichtern. Es basiert auf der Vorlage [`hampoelz/HTL_LaTeX-Template`](https://github.com/hampoelz/HTL_LaTeX-Template) mit Anpassungen für Diplomarbeiten.
 
+# Inhaltsverzeichnis
+
+* [Home](home)
+  * [Besonderheiten](#besonderheiten)
+  * [Beispiele](#beispiele)
+* [01 Erste Schritte](01-Erste-Schritte)
+* [02 Benutzung](02-Benutzung)
+
 # Besonderheiten
 
 **Einsteiger Freundlich**
@@ -30,12 +38,6 @@
 **Anpassbar**
 - Alles lässt sich individuell anpassen und konfigurieren
 - Die Vorlage kann angepasst und als eigene Vorlage übernommen werden _(Erweiterte Funktionen wie Updates und Git/GitHub-Integration können dabei ebenfalls übernommen werden)_
-
-# Inhaltsverzeichnis
-
-* [Home](home)
-* [01 Erste Schritte](01-Erste-Schritte)
-* [02 Benutzung](02-Benutzung)
 
 # Beispiele
 
