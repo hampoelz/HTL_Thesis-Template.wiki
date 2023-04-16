@@ -19,7 +19,7 @@
 
 # Grundlagen
 
-Da diese Vorlage auf der HTL Weiz-Vorlage _([hampoelz/HTL_LaTeX-Template](https://github.com/hampoelz/HTL_LaTeX-Template))_ basiert und nur einige Befehle für Diplomarbeiten hinzufügt, wird vorausgesetzt, dass Sie bereits mit den Grundlagen der HTL Weiz-Vorlage vertraut sind. Auf dieser Seite werden nur die hinzugefügten Befehle dokumentiert. Die grundlegende Dokumentation der HTL Weiz-Vorlage finden Sie unter [hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung).
+Da diese Vorlage auf der HTL Weiz-Vorlage _([hampoelz/HTL_LaTeX-Template](https://github.com/hampoelz/HTL_LaTeX-Template/wiki))_ basiert und nur einige Befehle für Diplomarbeiten hinzufügt, wird vorausgesetzt, dass Sie bereits mit den Grundlagen der HTL Weiz-Vorlage vertraut sind. Auf dieser Seite werden nur die hinzugefügten Befehle dokumentiert. Die grundlegende Dokumentation der HTL Weiz-Vorlage finden Sie unter [hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung](https://github.com/hampoelz/HTL_LaTeX-Template/wiki/02-Benutzung).
 
 # Projektordnerstruktur
 
