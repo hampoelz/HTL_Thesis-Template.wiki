@@ -42,7 +42,7 @@
 # Beispiele
 
 * [HTL_Thesis-Template.pdf](https://github.com/hampoelz/HTL_Thesis-Template/releases/download/build/HTL_Thesis-Template.pdf)
-* HTL_Diplomarbeit_Dokumentation _(demnächst verfügbar)_
+* [HTL_Diplomarbeit_Dokumentation.pdf](https://github.com/hampoelz/HTL_Diplomarbeit_Dokumentation/releases/download/build/HTL_Diplomarbeit_Dokumentation.pdf)_, source code: [hampoelz/HTL_Diplomarbeit_Dokumentation](https://github.com/hampoelz/HTL_Diplomarbeit_Dokumentation)_
 
 ---
 
